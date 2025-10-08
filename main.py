@@ -466,6 +466,8 @@ def main():
     except Exception as e:
         print(f"\n❌ Error in enhanced Bayesian pipeline: {str(e)}")
         import traceback
+import utils.transport
+import utils.session
         traceback.print_exc()
         return None
 

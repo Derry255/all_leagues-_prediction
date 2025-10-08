@@ -2,6 +2,8 @@ from flask import Flask, jsonify
 from app.routes import routes
 import logging
 
+import utils.transport
+import utils.session
 # Set up logging
 logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger(__name__)
